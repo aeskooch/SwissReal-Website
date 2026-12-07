@@ -1,0 +1,132 @@
+---
+// Project detail pages (/projects/<slug>), generated from src/content/projects.
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Img from '../../components/Img.astro';
+import Icon from '../../components/Icon.astro';
+import Button from '../../components/Button.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import Divider from '../../components/Divider.astro';
+import { getProjects, projectBySlug } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project) => ({ params: { slug: project.data.slug }, props: { project, projects } }));
+}
+const { project, projects } = Astro.props;
+const p = project.data;
+const { Content } = await render(project);
+const related = p.related.map((s: string) => projectBySlug(projects, s)).filter(Boolean);
+const specIcon: Record<string, string> = {
+  Client: 'client', Location: 'pin-thin', Size: 'size', Type: 'type', Services: 'services', Year: 'calendar', Status: 'status',
+};
+---
+<Base ogImage={p.heroImage}>
+  <section class="phero">
+    <div class="phero__bg" data-parallax="0.12"><Img src={p.heroImage} loading="eager" fetchpriority="high" sizes="100vw" alt="" /></div>
+    <div class="phero__shade"></div>
+    <h1 class="t-h1 phero__title" data-reveal>{p.heroTitle}</h1>
+  </section>
+
+  <section class="overview">
+    <div class="overview__text t-lead" data-reveal>{p.overview.map((t: string) => <p>{t}</p>)}</div>
+    <dl class="specs">
+      {p.specs.map((s: { label: string; value: string }) => (
+        <div class="spec" data-reveal>
+          <dt class="t-h3"><Icon name={specIcon[s.label] ?? 'type'} />{s.label}</dt>
+          <dd class="t-small">{s.value}</dd>
+        </div>
+      ))}
+    </dl>
+    <div class="prose project-body"><Content /></div>
+  </section>
+
+  {p.gallery.length > 0 && (
+    <section class="gallery" aria-label="Project gallery">
+      {p.gallery.map((col: string[], ci: number) => (
+        <div class:list={['gallery__col', ci !== 1 && 'gallery__col--offset']}>
+          {col.map((src, i) => (
+            <figure class="gallery__item" data-reveal style={`--d:${(ci * 0.08 + i * 0.04).toFixed(2)}s`}>
+              <Img src={src} sizes="(max-width: 809px) 100vw, (max-width: 999px) 50vw, 440px" alt={`${p.title} – image ${ci + 1}.${i + 1}`} />
+            </figure>
+          ))}
+        </div>
+      ))}
+    </section>
+  )}
+
+  <section class="others">
+    <div class="others__head">
+      <SectionHeading badge="Brand Collaborations" badgeIcon="collab" badgeColor="var(--snow)" title="OTHER PROJECTS YOU mAY FEEL INSPIRING" color="var(--light)" />
+      <p class="t-body others__intro" data-reveal>We're honored to have partnered with these reputable organizations on impactful architectural projects through the decades.</p>
+      <Divider variant="white" />
+    </div>
+    <div class="others__grid">
+      {related.map((r: any, i: number) => (
+        <a class="ocard" href={`/projects/${r.data.slug}`} data-reveal style={`--d:${(i % 2) * 0.1}s`}>
+          <div class="ocard__media"><Img src={r.data.cardImage} sizes="(max-width: 809px) 100vw, 660px" alt="" /></div>
+          <span class="ocard__view" aria-hidden="true">VIEW PROJECT</span>
+          <h3 class="t-h3 ocard__title">{r.data.title}</h3>
+        </a>
+      ))}
+    </div>
+    <div class="others__cta"><Button href="/projects" variant="light">VIEW ALL PROJECTS</Button></div>
+  </section>
+</Base>
+
+<style>
+  .phero { position: relative; margin-top: var(--header-h); height: 810px; max-height: calc(100svh - var(--header-h)); min-height: 420px; overflow: hidden; background: var(--light); display: flex; align-items: flex-end; justify-content: center; padding: 0 var(--pad-x) 20px; }
+  .phero__bg { position: absolute; inset: 0; transform: translateY(var(--py, 0)); }
+  .phero__bg :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .phero__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, .45) 100%); }
+  .phero__title { position: relative; color: var(--cream); text-align: center; }
+
+  .overview { background: var(--cream); padding: 50px var(--pad-x) 100px; }
+  .overview__text { max-width: 800px; margin: 0 auto; text-align: center; color: var(--dark); display: grid; gap: 1em; }
+  .specs { max-width: 800px; margin: 60px auto 0; }
+  .spec { display: grid; grid-template-columns: 1fr 400px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line-dark); }
+  .spec dt { display: flex; align-items: center; gap: 10px; color: var(--dark); text-transform: uppercase; }
+  .spec dt :global(.icon) { width: 18px; height: 18px; opacity: .6; }
+  .spec dd { text-align: right; color: var(--muted); }
+  .project-body { margin-top: 60px; }
+
+  .gallery { background: var(--dark); padding: 100px var(--pad-x); display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; align-items: start; }
+  .gallery__col { display: grid; gap: 10px; }
+  .gallery__col--offset { padding-top: 100px; }
+  .gallery__item { aspect-ratio: 4 / 3; overflow: hidden; }
+  .gallery__item :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease); }
+  .gallery__item:hover :global(img) { transform: scale(1.04); }
+
+  .others { background: var(--orange); color: var(--light); padding: 200px var(--pad-x) 120px; }
+  .others__head { display: grid; grid-template-columns: minmax(0, 600px) 400px; justify-content: space-between; align-items: end; row-gap: 30px; }
+  .others__head :global(.divider) { grid-column: 1 / -1; }
+  .others__head :global(.sh__title) { color: var(--light); }
+  .others__intro { color: var(--light); }
+  .others__grid { margin-top: 64px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .ocard { position: relative; display: block; aspect-ratio: 660 / 476; overflow: hidden; color: var(--light); }
+  .ocard__media { position: absolute; inset: 0; }
+  .ocard__media :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease); }
+  .ocard::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 65%, rgba(0, 0, 0, .55) 100%); transition: background-color .4s; }
+  .ocard:hover::after { background-color: rgba(20, 20, 20, .35); }
+  .ocard:hover .ocard__media :global(img) { transform: scale(1.04); }
+  .ocard__title { position: absolute; z-index: 1; left: 20px; right: 20px; bottom: 20px; text-align: center; text-transform: uppercase; }
+  .ocard__view { position: absolute; z-index: 1; inset: 50% 0 auto; transform: translateY(-50%); text-align: center; font-size: 24px; font-weight: 500; letter-spacing: .2px; opacity: 0; transition: opacity .4s; }
+  .ocard:hover .ocard__view { opacity: 1; }
+  .others__cta { display: flex; justify-content: center; margin-top: 64px; }
+
+  @media (max-width: 999px) {
+    .phero { height: 600px; }
+    .others { padding-top: 120px; }
+    .others__head { grid-template-columns: 1fr; }
+    .gallery { grid-template-columns: repeat(2, 1fr); }
+    .gallery__col--offset { padding-top: 0; }
+  }
+  @media (max-width: 809px) {
+    .phero { height: 340px; min-height: 0; }
+    .spec { grid-template-columns: 1fr; gap: 4px; }
+    .spec dd { text-align: left; }
+    .gallery { grid-template-columns: 1fr; padding: 60px var(--pad-x); }
+    .others { padding: 80px var(--pad-x) 80px; }
+    .others__grid { grid-template-columns: 1fr; gap: 10px; }
+  }
+</style>

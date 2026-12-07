@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import BlogCard from '../components/BlogCard.astro';
+import { getPosts, categoryPages } from '../lib/content';
+const posts = await getPosts();
+const hero = (categoryPages as any)['hero:publications'];
+---
+<Base>
+  <PageHero title={hero.h1} text={hero.text.join(' ')} />
+  <section class="pubs">
+    <div class="pubs__grid">
+      {posts.map((p, i) => <BlogCard post={p} delay={(i % 2) * 0.1} />)}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .pubs { background: var(--light); padding: 100px var(--pad-x); }
+  .pubs__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  @media (max-width: 809px) {
+    .pubs { padding: 60px var(--pad-x); }
+    .pubs__grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+</style>

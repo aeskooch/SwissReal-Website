@@ -1,0 +1,64 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import seoData from '../data/seo.json';
+
+interface Props {
+  /** Key into src/data/seo.json (the old site's path). Defaults to the current URL path. */
+  seoKey?: string;
+  title?: string;
+  description?: string;
+  ogImage?: string;
+  showContact?: boolean;
+  showFooter?: boolean;
+  bodyClass?: string;
+}
+const SITE = 'https://www.swissreal.com';
+const urlPath = decodeURI(Astro.url.pathname).replace(/\.html$/, '').replace(/\/index$/, '') || '/';
+const { seoKey = urlPath, showContact = true, showFooter = true, bodyClass } = Astro.props;
+const seo = (seoData as Record<string, any>)[seoKey] ?? (seoData as Record<string, any>)['/'];
+const title = Astro.props.title ?? seo.title;
+const description = Astro.props.description ?? seo.description;
+const canonical = seo.canonical ?? SITE + (seoKey === '/' ? '/' : seoKey);
+const abs = (p?: string) => (p ? (p.startsWith('http') ? p : SITE + p) : undefined);
+const ogImage = abs(Astro.props.ogImage ?? seo.ogImage);
+const ogTitle = Astro.props.title ?? seo.ogTitle ?? title;
+const twImage = abs(Astro.props.ogImage ?? seo.twitterImage ?? seo.ogImage);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="robots" content={seo.robots ?? 'max-image-preview:large'} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={ogTitle} />
+    <meta property="og:description" content={seo.ogDescription ?? description} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content={seo.twitterCard ?? 'summary_large_image'} />
+    <meta name="twitter:title" content={seo.twitterTitle ?? ogTitle} />
+    <meta name="twitter:description" content={seo.twitterDescription ?? description} />
+    {twImage && <meta name="twitter:image" content={twImage} />}
+    <meta name="theme-color" content="#2f2d30" />
+    <link rel="preload" href="/assets/fonts/Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+  </head>
+  <body class={bodyClass}>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    {showFooter && <Footer showContact={showContact} />}
+    <script>
+      import '../scripts/main.ts';
+    </script>
+  </body>
+</html>

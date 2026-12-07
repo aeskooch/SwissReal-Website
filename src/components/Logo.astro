@@ -1,0 +1,9 @@
+---
+// SwissReal mark. Uses currentColor so it can be white (header/footer) or coral (accents).
+interface Props { class?: string; title?: string }
+const { class: cls = '', title } = Astro.props;
+---
+<svg class={cls} viewBox="0 0 45 46" role={title ? 'img' : undefined} aria-hidden={title ? undefined : 'true'} aria-label={title} xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M22.489 9.387v13.451H0V0l11.366 9.452 11.123-.065Zm0 26.902V22.838h22.489v22.837l-11.372-9.452Z"/>
+  <path fill="currentColor" d="M44.977 22.838V0H22.104l22.873 22.838ZM0 22.838v22.837h22.873L0 22.838Z"/>
+</svg>

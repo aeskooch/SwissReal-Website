@@ -1,0 +1,24 @@
+---
+import Img from './Img.astro';
+import Icon from './Icon.astro';
+import type { Post } from '../lib/content';
+import { shortDate } from '../lib/content';
+interface Props { post: Post; compact?: boolean; delay?: number }
+const { post, compact = false, delay = 0 } = Astro.props;
+const p = post.data;
+---
+<article class="bcard" data-reveal style={`--d:${delay}s`}>
+  <div class="bcard__media" style={compact ? 'aspect-ratio:420/320' : undefined}>
+    <Img src={p.cardImage} alt="" sizes={compact ? '(max-width: 999px) 100vw, 420px' : '(max-width: 999px) 100vw, 660px'} />
+  </div>
+  <div class="bcard__body">
+    <p class="pill t-label">{p.category}</p>
+    <h3 class="t-h3 bcard__title">{p.title}</h3>
+    <div class="bcard__meta t-label">
+      <span><Icon name="pencil" />{p.author}</span>
+      <i class="line"></i>
+      <span><Icon name="calendar" /><time datetime={p.date}>{compact ? shortDate(p.date) : p.dateLabel}</time></span>
+    </div>
+  </div>
+  <a class="bcard__link" href={`/blog/${p.slug}`} aria-label={p.title}></a>
+</article>

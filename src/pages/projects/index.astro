@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProjectListing from '../../components/ProjectListing.astro';
+import { getProjects, categoryPages } from '../../lib/content';
+import { images } from '../../data/site';
+const projects = await getProjects();
+const hero = (categoryPages as any)['hero:projects'];
+---
+<Base>
+  <ProjectListing title={hero.h1} text={hero.text.join(' ')} bg={images.projectsHero} active="all" projects={projects} />
+</Base>

@@ -1,0 +1,20 @@
+# Replit configuration for the SwissReal website.
+# "Run" installs dependencies, builds the static site and starts the Express server on $PORT.
+modules = ["nodejs-20"]
+run = "npm install && npm run build && npm start"
+entrypoint = "server.mjs"
+
+[nix]
+channel = "stable-24_05"
+
+[env]
+NODE_ENV = "production"
+
+[deployment]
+deploymentTarget = "cloudrun"
+build = ["sh", "-c", "npm install && npm run build"]
+run = ["sh", "-c", "npm start"]
+
+[[ports]]
+localPort = 3000
+externalPort = 80

@@ -1,0 +1,109 @@
+{
+  "residential": {
+    "label": "Residential",
+    "slugs": [
+      "era-in-maple-ridge",
+      "pierwell-in-dundarave",
+      "terrace-heights",
+      "maple-ridge-master-planning-7-phases",
+      "historic-mansion-restoration",
+      "prince-rupert",
+      "watermark",
+      "peninsula",
+      "norfolk-place"
+    ]
+  },
+  "hospitality": {
+    "label": "Hospitality",
+    "slugs": [
+      "the-exchange-building"
+    ]
+  },
+  "Industrial": {
+    "label": "Industrial",
+    "slugs": [
+      "fedex-distribution-center",
+      "schenker-distribution-center"
+    ]
+  },
+  "commercial": {
+    "label": "Commercial",
+    "slugs": [
+      "era-in-maple-ridge",
+      "pierwell-in-dundarave",
+      "maple-ridge-master-planning-7-phases",
+      "the-exchange-building",
+      "historic-mansion-restoration",
+      "prince-rupert",
+      "watermark",
+      "re-development-of-retail-office-1755-burrard",
+      "old-stock-exchange-building",
+      "fedex-distribution-center",
+      "surrey-auto-mall",
+      "schenker-distribution-center",
+      "ikea-distribution-services",
+      "strip-mall"
+    ]
+  },
+  "Master-Plans": {
+    "label": "Master Plans",
+    "slugs": [
+      "maple-ridge-master-planning-7-phases",
+      "historic-mansion-restoration"
+    ]
+  },
+  "hero:projects": {
+    "h1": "Our Projects Portfolio",
+    "text": [
+      "Explore our innovative projects, each a testament to our dedication to excellence and creativity. From cutting-edge designs to groundbreaking solutions, our portfolio showcases our commitment to delivering exceptional results."
+    ]
+  },
+  "hero:projects/residential": {
+    "h1": "Residential",
+    "text": [
+      "Residential architecture involves the design of homes and private living spaces. This category encompasses a wide range of projects, including single-family houses, multi-family residences, apartments, and condominiums."
+    ]
+  },
+  "hero:projects/hospitality": {
+    "h1": "Hospitality",
+    "text": [
+      "Hospitality architecture focuses on designing spaces for hotels, resorts, restaurants, spas, and other establishments that cater to guests and visitors. The emphasis is on creating welcoming and comfortable environments that enhance the overall guest experience."
+    ]
+  },
+  "hero:projects/Industrial": {
+    "h1": "Private Residence",
+    "text": [
+      "A private residence specifically refers to the design and architecture of an individual's home. It is a subset of residential architecture and involves tailoring the design to the unique preferences and lifestyle of the homeowner."
+    ]
+  },
+  "hero:projects/commercial": {
+    "h1": "Commercial",
+    "text": [
+      "Commercial architecture involves designing spaces for business and commerce. This includes offices, retail stores, shopping centers, and other commercial structures. The design aims to meet functional requirements while also considering brand image and customer experience."
+    ]
+  },
+  "hero:projects/Master-Plans": {
+    "h1": "Historical",
+    "text": [
+      "Historical projects involve the preservation, restoration, or adaptive reuse of buildings or structures with historical significance. This category includes architectural projects aimed at maintaining the authenticity and cultural value of structures with historical importance."
+    ]
+  },
+  "hero:publications": {
+    "h1": "SWISSREAL PUBLICATIONS",
+    "text": [
+      "Stay informed with insights into the challenges and opportunities shaping modern cities, and discover the stories behind key developments in architecture and community living."
+    ]
+  },
+  "hero:contact-us": {
+    "h1": "Contact us",
+    "text": [
+      "Let us hear from you. Reach out to us with any questions or projects. We are here to hear from you"
+    ]
+  },
+  "hero:about": {
+    "h1": "About us",
+    "text": [
+      "Whether you're interested in partnership opportunities, have questions about our developments, or simply want to learn more about our vision for sustainable urban landscapes, we're here to listen and engage."
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+---
+// Article pages (/blog/<slug>), generated from src/content/blog.
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Img from '../../components/Img.astro';
+import Icon from '../../components/Icon.astro';
+import Button from '../../components/Button.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import Divider from '../../components/Divider.astro';
+import BlogCard from '../../components/BlogCard.astro';
+import ContactPanel from '../../components/ContactPanel.astro';
+import { getPosts, shortDate } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.data.slug }, props: { post, posts } }));
+}
+const { post, posts } = Astro.props;
+const p = post.data;
+const { Content } = await render(post);
+// The previous site always listed the three most recent articles here.
+const others = posts.slice(0, 3);
+---
+<Base seoKey={`/blog/${p.slug}`} ogImage={p.heroImage ?? p.cardImage} showContact={false}>
+  <article>
+    <header class:list={['ahero', !p.heroImage && 'ahero--noimg']}>
+      <div class="ahero__titles">
+        <h1 class="t-h1 ahero__title" data-reveal>{p.title}</h1>
+        {p.subtitle && <p class="ahero__sub" data-reveal style="--d:.1s">{p.subtitle}</p>}
+      </div>
+      <div class="ahero__media">
+        {p.heroImage && <Img src={p.heroImage} loading="eager" fetchpriority="high" sizes="100vw" alt="" />}
+        <div class="ahero__meta t-label">
+          <span><Icon name="pencil" />{p.author}</span>
+          <span class="ahero__right">
+            <span><Icon name="calendar" /><time datetime={p.date}>{shortDate(p.date)}</time></span>
+            <span class="ahero__pill">{p.category}</span>
+          </span>
+        </div>
+      </div>
+    </header>
+    <section class="abody"><div class="prose"><Content /></div></section>
+  </article>
+
+  <section class="more">
+    <SectionHeading badge="BLOGS & Insights" badgeIcon="article" title="OTHER ARTICLES" />
+    <Divider />
+    <div class="more__cta"><Button href="/publications">View All blogs</Button></div>
+    <div class="more__grid">
+      {others.map((o, i) => <BlogCard post={o} compact delay={i * 0.08} />)}
+    </div>
+  </section>
+
+  <section class="acontact">
+    <ContactPanel layout="split" id="contact" />
+  </section>
+</Base>
+
+<style>
+  .ahero { background: var(--dark); color: var(--cream); padding-top: 64px; }
+  .ahero__titles { max-width: 1000px; margin: 0 auto; padding: 100px var(--pad-x) 60px; text-align: center; display: grid; gap: 20px; }
+  .ahero__title { font-size: 68px; letter-spacing: -3.7px; line-height: 1.05; color: var(--cream); }
+  .ahero__sub { font-size: 29px; line-height: 1.2; font-weight: 400; color: rgba(242, 240, 235, .8); }
+  .ahero__media { position: relative; height: 810px; max-height: 90svh; overflow: hidden; }
+  .ahero__media :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .ahero__media::after { content: ''; position: absolute; inset: auto 0 0; height: 260px; background: linear-gradient(180deg, rgba(47, 45, 48, 0) 0%, rgba(47, 45, 48, .9) 100%); }
+  .ahero--noimg .ahero__media { height: 90px; }
+  .ahero__meta { position: absolute; z-index: 1; left: 50%; bottom: 20px; width: min(800px, calc(100% - 40px)); transform: translateX(-50%); display: flex; justify-content: space-between; align-items: center; gap: 20px; color: var(--light); }
+  .ahero__meta span { display: inline-flex; align-items: center; gap: 6px; }
+  .ahero__meta :global(.icon) { width: 14px; height: 14px; }
+  .ahero__right { gap: 30px !important; }
+  .ahero__pill { padding: 4px 18px; border-radius: 22px; background: rgba(255, 255, 255, .1); }
+  .ahero__title { text-transform: uppercase; }
+
+  .abody { background: var(--light); padding: 100px var(--pad-x); }
+  .more { background: var(--light); padding: 0 var(--pad-x) 100px; }
+  .more :global(.sh__title) { color: var(--ink); letter-spacing: -2.8px; }
+  .more :global(.divider) { margin-top: 21px; }
+  .more__cta { display: flex; justify-content: flex-end; margin-top: 30px; padding-right: 54px; }
+  .more__grid { margin-top: 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .acontact { background: var(--dark); padding: 191px var(--pad-x) 100px; }
+
+  @media (max-width: 999px) {
+    .ahero__title { font-size: 48px; letter-spacing: -2.3px; }
+    .ahero__sub { font-size: 22px; }
+    .ahero__media { height: 560px; }
+    .more__grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 809px) {
+    .ahero__titles { padding: 60px var(--pad-x) 40px; }
+    .ahero__title { font-size: 32px; letter-spacing: -1.4px; }
+    .ahero__sub { font-size: 18px; }
+    .ahero__media { height: 380px; }
+    .ahero__meta { flex-wrap: wrap; }
+    .abody { padding: 60px var(--pad-x); }
+    .more__cta { justify-content: flex-start; padding: 0; }
+    .more__grid { grid-template-columns: 1fr; }
+    .acontact { padding: 40px var(--pad-x) 60px; }
+  }
+</style>

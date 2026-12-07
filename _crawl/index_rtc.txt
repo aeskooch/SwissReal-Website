@@ -1,0 +1,215 @@
+---
+p: Home
+---
+p: About
+---
+p: Projects
+---
+p: Publications
+---
+p: Contact us
+---
+p: All
+---
+p: Architectural Design
+---
+p: Interior Design
+---
+p: Urban Planning
+---
+p: Landscaping Design
+---
+p: Construction Managem.
+---
+p: Building Renovation
+---
+p: Lighting Design
+---
+p: Feasibility Studies
+---
+p: Building Code Compliance
+---
+p: 3D Visualization
+---
+foreignObject: SWISSREAl
+---
+h1: GROUP OF COMPANIES
+---
+p: LEARN MORE
+---
+p: Presenting Our Pinnacle Project
+---
+h2: EXCHANGE
+---
+p: Explore the Culmination of Innovation and Excellence
+---
+p: VIEW PROJECT
+---
+p: ACHIEVEMENTS & MILESTONES
+---
+h2: Landmarks of Success
+---
+h3: Our Milestone Achievements
+---
+h2: 1M+
+---
+p: Clients Served
+---
+h2: 50+
+---
+p: Successful Projects
+---
+h2: 15
+---
+p: Recognitions
+---
+h2: 40+
+---
+p: Years of Experience
+---
+p: Pioneering Sustainable Growth and Lasting Value Through Environmental, Social, and Governance Principles.
+---
+h2:  Why SWISSREAL?
+---
+h3: Pioneering Sustainable Development
+---
+h3: A Partnership for People and the Planet
+
+---
+h3: Environmental Stewardship
+---
+h3: Social Responsibility
+---
+h3: Excellence in Governance
+---
+h3: Strategic Innovation
+---
+h3: Building Sustainable Legacies
+---
+h2: Residential
+---
+h3: Building Beyond Walls
+---
+p: VIEW ALL RESIDENTIALS
+---
+h3: Pierwell In Dundarave Village
+---
+p: YEAR
+---
+p: Current
+---
+p: LOCATION
+---
+p: Dundarave Village, West Vancouver, Canada
+---
+h3: Maple Ridge Master Planning 7 phases
+---
+p: 2020
+---
+p: Maple Ridge, BC, Canada
+---
+h2: Commercial
+---
+p: VIEW ALL COMMERCIALS
+---
+h3: The Exchange Building
+---
+p: 2019
+---
+p: 475 Howe Street, Vancouver, Canada
+---
+h3: FedEx Distribution Center
+---
+p: 1988
+---
+p: 3151 Aylmer Road, Richmond
+---
+h2: A Legacy of Partnerships
+---
+p: We're honoured to have partnered with these reputable organizations on impactful projects through the decades.
+---
+p: BC HYDRO
+---
+p: Credit Suisse
+---
+p: Fedex
+---
+p: Johnston Meier Insurance Agencies Group
+---
+p: sitEX
+---
+p: Becker & Kries
+---
+p: polaris realty
+---
+p: Aultrust
+---
+p: Amazon
+---
+p: OUR TEAM
+---
+h2: Welcome to the SwissReal Team
+---
+h3: where expertise and vision converge to shape the future of real estate.
+---
+p: Our team's forward-thinking approach ensures that we meet and exceed the expectations of those who entrust us with their investment goals.
+---
+p: VIEW ALL MEMBERS
+---
+p: Franz U. Gehriger is a distinguished figure in the realm of international real estate, bringing a wealth of expertise and a global perspective to the industry. A native of Switzerland, Franz's academic journey led him to the prestigious University of St. Gallen, a bastion of Swiss business acumen, where he honed his expertise in investment, development, and management. Furthering his education in Canada, he graduated from the University of British Columbia, adding a nuanced understanding of North American markets to his skill set. 
+
+In the late 1970s, Franz's career began with a pivotal role at Credit Suisse, where he was entrusted with significant responsibilities in international financing and taxation. His adeptness in navigating the complex financial landscape earned him a sterling reputation. 
+
+The 1980s marked a period of ascension in Franz's career as he took the helm of Polaris Realty (Canada) Ltd. As President, he masterfully managed an extensive and diverse Canadian real estate portfolio valued at nearly $1 billion, showcasing his prowess in both leadership and real estate acumen. 
+
+In 1984, Franz channeled his vast experience and entrepreneurial spirit into founding SwissReal. Under his visionary leadership, the company has flourished, becoming synonymous with excellence and innovation in the real estate sector. Franz's role extends beyond executive leadership as a licensed real estate broker, allowing him to maintain a hands-on approach to the business and ensuring a personal touch in the company's dealings. 
+
+Franz U. Gehriger's career is a testament to his unwavering dedication to the field of real estate, his exceptional leadership, and his ability to foresee and capitalize on market trends. His profound impact on the industry is underscored by his commitment to integrity, innovation, and strategic growth, making him a paragon among his peers.
+---
+h3: Franz U. Gehriger
+---
+p: EXECUTIVE DIRECTOR & FOUNDER
+---
+p: BUILDING TOMORROW
+---
+p: SUSTAINABLE SPACES
+---
+p: LASTING LEGACIES
+---
+p: PHONE
+---
+p: (604) 688-5311
+---
+p: VISIT US
+---
+p: #1510 - 475 Howe StreetVancouver, BC, V6C 2B3
+---
+p: SEE ON MAP
+---
+h3: CONTACT US
+---
+p: We're excited to connect with you! Fill out the form below, and let's embark on the journey of turning your vision into a reality.
+---
+h4: NAVIGATE
+---
+p: Contact
+---
+h4: Projects
+---
+p: Hospitality
+---
+p: Residential
+---
+p: Industrial
+---
+p: Commercial
+---
+p: Master Plans
+---
+h4: SOCIAL MEDIA
+---
+p: Facebook
+---
+p: Linkedin
+---
+p: Instagram

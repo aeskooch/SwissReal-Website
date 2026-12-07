@@ -1,0 +1,14 @@
+---
+import Img from './Img.astro';
+import { images } from '../data/site';
+interface Props { title: string; text?: string; bg?: string }
+const { title, text, bg = images.pageHero } = Astro.props;
+---
+<section class="page-hero">
+  <div class="page-hero__bg"><Img src={bg} loading="eager" sizes="120vw" /></div>
+  <div class="page-hero__inner">
+    <h1 class="t-h1" data-reveal>{title}</h1>
+    {text && <p class="page-hero__text t-body" data-reveal style="--d:.15s">{text}</p>}
+    <slot />
+  </div>
+</section>

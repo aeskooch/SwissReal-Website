@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import ContactPanel from '../components/ContactPanel.astro';
+import { categoryPages } from '../lib/content';
+const hero = (categoryPages as any)['hero:contact-us'];
+---
+<Base showContact={false}>
+  <PageHero title={hero.h1} text={hero.text.join(' ')} />
+  <section class="contact-section">
+    <ContactPanel layout="split" id="contact" />
+  </section>
+</Base>
+
+<style>
+  .contact-section { background: var(--dark); padding: 191px var(--pad-x) 100px; }
+  @media (max-width: 809px) { .contact-section { padding: 40px var(--pad-x) 60px; } }
+</style>

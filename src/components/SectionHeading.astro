@@ -1,0 +1,15 @@
+---
+import Icon from './Icon.astro';
+interface Props {
+  badge?: string; badgeIcon?: string; title: string; sub?: string; tag?: 'h1' | 'h2';
+  class?: string; color?: string; badgeColor?: string; titleClass?: string;
+}
+const { badge, badgeIcon = 'buildings', title, sub, tag: Tag = 'h2', class: cls = '', color, badgeColor, titleClass = '' } = Astro.props;
+---
+<div class:list={['sh', cls]} data-reveal>
+  {badge !== undefined && (
+    <p class="badge sh__badge t-label" style={badgeColor ? `color:${badgeColor}` : undefined}><Icon name={badgeIcon} />{badge && <span>{badge}</span>}</p>
+  )}
+  <Tag class:list={['t-h2 sh__title', titleClass]} style={color ? `color:${color}` : undefined} set:html={title} />
+  {sub && <h3 class="t-h3o sh__sub" style={color && color !== 'var(--dark)' ? `color:${color}` : undefined}>{sub}</h3>}
+</div>

@@ -1,0 +1,42 @@
+---
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import { contact } from '../data/site';
+interface Props { layout?: 'stacked' | 'split'; id?: string }
+const { layout = 'stacked', id = 'contact' } = Astro.props;
+const formId = `${id}-form`;
+---
+<div class:list={['contact-panel', layout === 'split' && 'contact-panel--split']} id={id} data-reveal>
+  <div class="contact-panel__grid">
+    <div class="contact-panel__info">
+      <div class="contact-row">
+        <p class="contact-row__label t-label"><Icon name="phone" />Phone</p>
+        <p class="contact-row__value"><a href={contact.phoneHref}>{contact.phone}</a></p>
+      </div>
+      <div class="contact-row">
+        <p class="contact-row__label t-label"><Icon name="map-pin" />Visit us</p>
+        <div>
+          <p class="contact-row__value">{contact.addressLines[0]}<br />{contact.addressLines[1]}</p>
+          <a class="contact-row__map" href={contact.mapUrl} target="_blank" rel="noopener">See on map <Icon name="arrow-right-bold" /></a>
+        </div>
+      </div>
+      <div class="contact-panel__logo"><Logo /></div>
+    </div>
+    <div class="contact-panel__form">
+      <h3 class="t-h3">{contact.formTitle}</h3>
+      <p>{contact.formIntro}</p>
+      <form class="cform" id={formId} action="/api/contact" method="post" data-contact-form novalidate>
+        <label class="sr-only" for={`${formId}-name`}>Name</label>
+        <input id={`${formId}-name`} name="name" type="text" placeholder="Name" autocomplete="name" required maxlength="200" />
+        <label class="sr-only" for={`${formId}-email`}>Email</label>
+        <input id={`${formId}-email`} name="email" type="email" placeholder="Email" autocomplete="email" required maxlength="200" />
+        <label class="sr-only" for={`${formId}-message`}>Message</label>
+        <textarea id={`${formId}-message`} name="message" placeholder="Message" required maxlength="5000"></textarea>
+        <div class="cform__hp" aria-hidden="true"><label>Leave empty <input name="company_website" tabindex="-1" autocomplete="off" /></label></div>
+        <input type="hidden" name="page" value={Astro.url.pathname} />
+        <button type="submit">Submit</button>
+        <p class="cform__status" role="status" aria-live="polite" data-status></p>
+      </form>
+    </div>
+  </div>
+</div>

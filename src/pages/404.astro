@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import { images } from '../data/site';
+---
+<Base seoKey="/404" showContact={false}>
+  <div class="nf-wrap"><section class="nf">
+    <div class="nf__bg"><Img src={images.pageHero} sizes="100vw" loading="eager" alt="" /></div>
+    <div class="nf__inner">
+      <h1 class="t-h1">404</h1>
+      <p class="t-body">Looks like you've ventured into the Bermuda Triangle of the Internet</p>
+    </div>
+  </section></div>
+</Base>
+
+<style>
+  .nf-wrap { background: var(--dark); padding-top: 262px; }
+  .nf { position: relative; height: 638px; display: grid; place-items: center; text-align: center; color: var(--cream); background: var(--dark); overflow: hidden; }
+  .nf__bg { position: absolute; inset: 0; opacity: .08; }
+  .nf__bg :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .nf__inner { position: relative; display: grid; gap: 14px; justify-items: center; padding: 0 20px; }
+  .nf .t-body { color: rgba(242, 240, 235, .8); }
+  @media (max-width: 809px) { .nf-wrap { padding-top: 64px; } .nf { height: 480px; } }
+</style>

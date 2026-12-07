@@ -1,0 +1,39 @@
+---
+import Icon from './Icon.astro';
+import ContactPanel from './ContactPanel.astro';
+import { nav, projectCategories, social, marquee, images } from '../data/site';
+interface Props { showContact?: boolean }
+const { showContact = true } = Astro.props;
+const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+const navLinks = [...nav, { label: 'Contact', href: '/contact-us' }];
+const items = [...marquee, ...marquee];
+---
+<footer class="site-footer">
+  <div class="site-footer__sketch"><img src={images.sketch} alt="" loading="lazy" /></div>
+  <div class="marquee footer-marquee" aria-hidden="true" style="--marquee-dur:38s">
+    {[0, 1].map(() => (
+      <div class="marquee__track">
+        {items.map((t) => <p class="footer-marquee__item t-quote">{t}</p>)}
+      </div>
+    ))}
+  </div>
+  {showContact && <div class="site-footer__contact container"><ContactPanel layout="stacked" id="footer-contact" /></div>}
+  <div class="site-footer__cols">
+    <div>
+      <h4>Navigate</h4>
+      <ul>{navLinks.map((l) => <li><a href={l.href} aria-current={path === l.href ? 'page' : undefined}>{l.label}</a></li>)}</ul>
+    </div>
+    <div>
+      <h4>Projects</h4>
+      <ul>{projectCategories.map((l) => <li><a href={l.href} aria-current={path === l.href ? 'page' : undefined}>{l.label}</a></li>)}</ul>
+    </div>
+    <div>
+      <h4>Social media</h4>
+      <ul>
+        {social.map((s) => (
+          <li><a class="social-link" href={s.href} target="_blank" rel="noopener"><span class="social-link__icon"><Icon name={s.icon} /></span>{s.label}</a></li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</footer>

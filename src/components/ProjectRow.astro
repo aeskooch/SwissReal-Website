@@ -1,0 +1,23 @@
+---
+import Img from './Img.astro';
+import type { Project } from '../lib/content';
+interface Props { project: Project; panel?: boolean }
+const { project, panel = false } = Astro.props;
+const p = project.data;
+const tagText = p.tagsLabel;
+---
+<article class:list={['prow', panel && 'prow--panel']} data-reveal>
+  <div class="prow__media">
+    <Img src={p.cardImage} alt="" sizes="(max-width: 999px) 100vw, 640px" />
+    <h3 class="t-h3 prow__title">{p.title}</h3>
+  </div>
+  <div class="prow__body">
+    <p class="prow__tags t-label">{tagText}</p>
+    <div class="prow__desc t-small">{p.excerpt.map((t) => <p>{t}</p>)}</div>
+    <div class="meta">
+      <div><p class="t-label meta__k">Year</p><p class="meta__v">{p.year}</p></div>
+      <div><p class="t-label meta__k">Location</p><p class="meta__v">{p.location}</p></div>
+    </div>
+  </div>
+  <a class="prow__link" href={`/projects/${p.slug}`} aria-label={`View project: ${p.title}`}></a>
+</article>

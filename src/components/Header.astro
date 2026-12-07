@@ -1,0 +1,23 @@
+---
+import Logo from './Logo.astro';
+import Button from './Button.astro';
+import { nav } from '../data/site';
+const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path === href || path.startsWith(href + '/'));
+---
+<header class="site-header" data-header>
+  <a href="/" class="site-header__logo" aria-label="SwissReal Group of Companies — Home"><Logo /></a>
+  <nav class="site-nav" aria-label="Main">
+    <ul class="site-nav__links">
+      {nav.map((l) => <li><a href={l.href} aria-current={isCurrent(l.href) ? 'page' : undefined}>{l.label}</a></li>)}
+    </ul>
+    <Button href="/contact-us" variant="light" plain>Contact us</Button>
+  </nav>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+    <span class="menu-toggle__lines"></span><span class="sr-only">Menu</span>
+  </button>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+  {nav.map((l) => <a class="mobile-menu__link" href={l.href} aria-current={isCurrent(l.href) ? 'page' : undefined}>{l.label}</a>)}
+  <Button href="/contact-us" variant="light">Contact us</Button>
+</nav>

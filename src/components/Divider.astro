@@ -1,0 +1,8 @@
+---
+// Thin rule with an orange bar that grows as the section scrolls through the viewport.
+interface Props { variant?: 'dark' | 'light' | 'white'; class?: string }
+const { variant = 'dark', class: cls = '' } = Astro.props;
+---
+<div class:list={['divider', variant === 'light' && 'divider--light', variant === 'white' && 'divider--light divider--white', cls]} data-progress>
+  <span class="divider__bar"></span>
+</div>

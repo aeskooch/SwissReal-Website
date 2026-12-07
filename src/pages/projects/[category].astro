@@ -1,0 +1,19 @@
+---
+// Category pages keep the old URLs exactly, including the case of /projects/Industrial and /projects/Master-Plans.
+import Base from '../../layouts/Base.astro';
+import ProjectListing from '../../components/ProjectListing.astro';
+import { getProjects, projectBySlug, categoryPages } from '../../lib/content';
+import { projectCategories } from '../../data/site';
+
+export function getStaticPaths() {
+  return projectCategories.filter((c) => c.key !== 'all').map((c) => ({ params: { category: c.key } }));
+}
+const { category } = Astro.params;
+const all = await getProjects();
+const cat = (categoryPages as any)[category!];
+const hero = (categoryPages as any)[`hero:projects/${category}`];
+const projects = cat.slugs.map((s: string) => projectBySlug(all, s)).filter(Boolean);
+---
+<Base>
+  <ProjectListing title={hero.h1} text={hero.text.join(' ')} active={category!} projects={projects} panel />
+</Base>

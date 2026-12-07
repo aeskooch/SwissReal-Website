@@ -1,0 +1,405 @@
+{"title":"SwissReal Group of Companies","desc":"At SwissReal, we pride ourselves on our robust and diverse development portfolio, which showcases our deep commitment to building vibrant communities and our extensive experience spanning several decades. ","canon":"https://www.swissreal.com/","og":"https://framerusercontent.com/assets/l8hl4cg2T3zPpyq3okljMfBnKQ.svg"}
+[a href=./]
+[a href=./]
+<a> Home
+[a href=./about]
+<a> About
+[a href=./projects]
+<a> Projects
+[a href=./publications]
+<a> Publications
+[a href=./contact-us]
+<p> Contact us
+[a href=./]
+[a href=./]
+<a> Home
+[a href=./about]
+<a> About
+[a href=./projects]
+<a> Projects
+[a href=./publications]
+<a> Publications
+[a href=./]
+<p> All
+[a href=./]
+<p> Architectural Design
+[a href=./]
+<p> Interior Design
+[a href=./]
+<p> Urban Planning
+[a href=./]
+<p> Landscaping Design
+[a href=./]
+<p> Construction Managem.
+[a href=./]
+<p> Building Renovation
+[a href=./]
+<p> Lighting Design
+[a href=./]
+<p> Feasibility Studies
+[a href=./]
+<p> Building Code Compliance
+[a href=./]
+<p> 3D Visualization
+[a href=./contact-us]
+<p> Contact us
+[img alt="" src=https://framerusercontent.com/images/flZQuFxkzDpggTirRoV1xygWIsM.webp]
+<h1> GROUP OF COMPANIES
+<h1> GROUP OF COMPANIES
+<h1> GROUP OF COMPANIES
+<h1> GROUP OF COMPANIES
+[a href=./#why-swissreal]
+<p> LEARN MORE
+[img alt="" src=https://framerusercontent.com/images/0i4ye8r5VBK0bwp7jdEOCcblaw.webp]
+<p> Presenting Our Pinnacle Project
+<h2> EXCHANGE
+<p> Explore the Culmination of Innovation and Excellence
+[a href=./projects/the-exchange-building]
+<p> VIEW PROJECT
+<p> ACHIEVEMENTS & MILESTONES
+<p> ACHIEVEMENTS & MILESTONES
+<h2> Landmarks of Success
+<h2> Landmarks of Success
+<h3> Our Milestone Achievements
+<h3> Our Milestone Achievements
+<h2> 1M+
+<p> Clients Served
+<h2> 50+
+<p> Successful Projects
+<h2> 15
+<p> Recognitions
+<h2> 40+
+<p> Years of Experience
+<p> Pioneering Sustainable Growth and Lasting Value Through Environmental, Social, and Governance Principles.
+<p> Pioneering Sustainable Growth and Lasting Value Through Environmental, Social, and Governance Principles.
+[img alt="" src=https://framerusercontent.com/images/nMv6NGfj469zVRDkCyBw8QNe7hs.jpg]
+<h2> Why SWISSREAL?
+<h2> Why SWISSREAL?
+<h2> Why SWISSREAL?
+<h2> Why SWISSREAL?
+<h3> Pioneering Sustainable Development
+<h3> A Partnership for People and the Planet
+<h3> Environmental Stewardship
+<h3> Social Responsibility
+<h3> Excellence in Governance
+<h3> Strategic Innovation
+<h3> Building Sustainable Legacies
+<p> Projects
+<p> Projects
+<h2> Residential
+<h2> Residential
+<h3> Building Beyond Walls
+<h3> Building Beyond Walls
+[a href=./projects/residential]
+<p> VIEW ALL RESIDENTIALS
+[a href=./projects/pierwell-in-dundarave]
+<h3> Pierwell In Dundarave Village
+[img alt="" src=https://framerusercontent.com/images/v0fsHJiUC8k8jekRRDV8azuOvNA.jpg]
+<p> YEAR
+<p> Current
+<p> LOCATION
+<p> Dundarave Village, West Vancouver, Canada
+[a href=./projects/pierwell-in-dundarave]
+<h3> Pierwell In Dundarave Village
+[img alt="" src=https://framerusercontent.com/images/v0fsHJiUC8k8jekRRDV8azuOvNA.jpg]
+<p> YEAR
+<p> Current
+<p> LOCATION
+<p> Dundarave Village, West Vancouver, Canada
+[a href=./projects/maple-ridge-master-planning-7-phases]
+<h3> Maple Ridge Master Planning 7 phases
+[img alt="" src=https://framerusercontent.com/images/5PoId3G0cNbhJMmex5GgNcxVd0.jpg]
+<p> YEAR
+<p> 2020
+<p> LOCATION
+<p> Maple Ridge, BC, Canada
+[a href=./projects/maple-ridge-master-planning-7-phases]
+<h3> Maple Ridge Master Planning 7 phases
+[img alt="" src=https://framerusercontent.com/images/5PoId3G0cNbhJMmex5GgNcxVd0.jpg]
+<p> YEAR
+<p> 2020
+<p> LOCATION
+<p> Maple Ridge, BC, Canada
+<p> Projects
+<p> Projects
+<h2> Commercial
+<h2> Commercial
+<h3> Building Beyond Walls
+<h3> Building Beyond Walls
+[a href=./projects/commercial]
+<p> VIEW ALL COMMERCIALS
+[a href=./projects/the-exchange-building]
+<h3> The Exchange Building
+[img alt="" src=https://framerusercontent.com/images/0i4ye8r5VBK0bwp7jdEOCcblaw.webp]
+<p> YEAR
+<p> 2019
+<p> LOCATION
+<p> 475 Howe Street, Vancouver, Canada
+[a href=./projects/the-exchange-building]
+<h3> The Exchange Building
+[img alt="" src=https://framerusercontent.com/images/0i4ye8r5VBK0bwp7jdEOCcblaw.webp]
+<p> YEAR
+<p> 2019
+<p> LOCATION
+<p> 475 Howe Street, Vancouver, Canada
+[a href=./projects/fedex-distribution-center]
+<h3> FedEx Distribution Center
+[img alt="" src=https://framerusercontent.com/images/36oT24Pu2FKEINjBkqOKc4E.png]
+<p> YEAR
+<p> 1988
+<p> LOCATION
+<p> 3151 Aylmer Road, Richmond
+[a href=./projects/fedex-distribution-center]
+<h3> FedEx Distribution Center
+[img alt="" src=https://framerusercontent.com/images/36oT24Pu2FKEINjBkqOKc4E.png]
+<p> YEAR
+<p> 1988
+<p> LOCATION
+<p> 3151 Aylmer Road, Richmond
+<h2> A Legacy of Partnerships
+<h2> A Legacy of Partnerships
+<h2> A Legacy of Partnerships
+<h2> A Legacy of Partnerships
+<p> We're honoured to have partnered with these reputable organizations on impactful projects through the decades.
+<p> We're honoured to have partnered with these reputable organizations on impactful projects through the decades.
+[img alt="" src=https://framerusercontent.com/images/ve3qrjHvfqQOz3VsRFv3VxZhXXA.png]
+[img alt="" src=https://framerusercontent.com/images/SIR3IRLSYX2qGl8NVR5X6aQAbo.png]
+[img alt="" src=https://framerusercontent.com/images/8dDSIc1GZPlWZkE3vwwiVapQARM.png]
+[img alt="" src=https://framerusercontent.com/images/8dDSIc1GZPlWZkE3vwwiVapQARM.png]
+[img alt="" src=https://framerusercontent.com/images/gMfCiYoFfvwOkycyvUnOATVsQS0.png]
+[img alt="" src=https://framerusercontent.com/images/jUONi3z5gliwTwZQoM3D2u7bXJY.png]
+[img alt="" src=https://framerusercontent.com/images/BUuTJifQwS2Wn23Dp79HkApHWKo.png]
+[img alt="" src=https://framerusercontent.com/images/BUuTJifQwS2Wn23Dp79HkApHWKo.png]
+[img alt="" src=https://framerusercontent.com/images/gMfCiYoFfvwOkycyvUnOATVsQS0.png]
+<p> BC HYDRO
+[img alt="" src=https://framerusercontent.com/images/SIR3IRLSYX2qGl8NVR5X6aQAbo.png]
+<p> Credit Suisse
+[img alt="" src=https://framerusercontent.com/images/ve3qrjHvfqQOz3VsRFv3VxZhXXA.png]
+<p> Fedex
+[img alt="" src=https://framerusercontent.com/images/8dDSIc1GZPlWZkE3vwwiVapQARM.png]
+<p> Johnston Meier Insurance Agencies Group
+[img alt="" src=https://framerusercontent.com/images/jUONi3z5gliwTwZQoM3D2u7bXJY.png]
+<p> sitEX
+[img alt="" src=https://framerusercontent.com/images/BUuTJifQwS2Wn23Dp79HkApHWKo.png]
+<p> Becker & Kries
+[img alt="" src=https://framerusercontent.com/images/Yubw0idIsQRmPkGwnW7303rORiQ.png]
+<p> polaris realty
+[img alt="" src=https://framerusercontent.com/images/MEgCGh22qpEnOyrJDoIkjKRBinE.png]
+<p> Aultrust
+[img alt="" src=https://framerusercontent.com/images/NkLB2YM0nSRi6AxFWcTWCuoEZJ0.png]
+<p> Amazon
+[img alt="" src=https://framerusercontent.com/images/gMfCiYoFfvwOkycyvUnOATVsQS0.png]
+<p> BC HYDRO
+[img alt="" src=https://framerusercontent.com/images/SIR3IRLSYX2qGl8NVR5X6aQAbo.png]
+<p> Credit Suisse
+[img alt="" src=https://framerusercontent.com/images/ve3qrjHvfqQOz3VsRFv3VxZhXXA.png]
+<p> Fedex
+[img alt="" src=https://framerusercontent.com/images/8dDSIc1GZPlWZkE3vwwiVapQARM.png]
+<p> Johnston Meier Insurance Agencies Group
+[img alt="" src=https://framerusercontent.com/images/jUONi3z5gliwTwZQoM3D2u7bXJY.png]
+<p> sitEX
+[img alt="" src=https://framerusercontent.com/images/BUuTJifQwS2Wn23Dp79HkApHWKo.png]
+<p> Becker & Kries
+[img alt="" src=https://framerusercontent.com/images/Yubw0idIsQRmPkGwnW7303rORiQ.png]
+<p> polaris realty
+[img alt="" src=https://framerusercontent.com/images/MEgCGh22qpEnOyrJDoIkjKRBinE.png]
+<p> Aultrust
+[img alt="" src=https://framerusercontent.com/images/NkLB2YM0nSRi6AxFWcTWCuoEZJ0.png]
+<p> Amazon
+<p> OUR TEAM
+<p> OUR TEAM
+<h2> Welcome to the SwissReal Team
+<h2> Welcome to the SwissReal Team
+<h3> where expertise and vision converge to shape the future of real estate.
+<h3> where expertise and vision converge to shape the future of real estate.
+<p> Our team's forward-thinking approach ensures that we meet and exceed the expectations of those who entrust us with their investment goals.
+<p> Our team's forward-thinking approach ensures that we meet and exceed the expectations of those who entrust us with their investment goals.
+[a href=./about#team]
+<p> VIEW ALL MEMBERS
+[img alt="" src=https://framerusercontent.com/images/85O4r2zo4rJ8qDyb7VRiFFIfCY.jpg]
+<p> Franz U. Gehriger is a distinguished figure in the realm of international real estate, bringing a wealth of expertise and a global perspective to the industry. A native of Switzerland, Franz's academic journey led him to the prestigious University of St. Gallen, a bastion of Swiss business acumen, where he honed his expertise in investment, development, and management. Furthering his education in Canada, he graduated from the University of British Columbia, adding a nuanced understanding of North American markets to his skill set. 
+
+In the late 1970s, Franz's career began with a pivotal role at Credit Suisse, where he was entrusted with significant responsibilities in international financing and taxation. His adeptness in navigating the complex financial landscape earned him a sterling reputation. 
+
+The 1980s marked a period of ascension in Franz's career as he took the helm of Polaris Realty (Canada) Ltd. As President, he masterfully managed an extensive and diverse Canadian real estate portfolio valued at nearly $1 billion, showcasing his prowess in both leadership and real estate acumen. 
+
+In 1984, Franz channeled his vast experience and entrepreneurial spirit into founding SwissReal. Under his visionary leadership, the company has flourished, becoming synonymous with excellence and innovation in the real estate sector. Franz's role extends beyond executive leadership as a licensed real estate broker, allowing him to maintain a hands-on approach to the business and ensuring a personal touch in the company's dealings. 
+
+Franz U. Gehriger's career is a testament to his unwavering dedication to the field of real estate, his exceptional leadership, and his ability to foresee and capitalize on market trends. His profound impact on the industry is underscored by his commitment to integrity, innovation, and strategic growth, making him a paragon among his peers.
+<h3> Franz U. Gehriger
+<p> EXECUTIVE DIRECTOR & FOUNDER
+[img alt="" src=https://framerusercontent.com/images/9fkY4aD8cQ7RHUwy2LDm21AUj7k.svg]
+<p> BUILDING TOMORROW
+<p> SUSTAINABLE SPACES
+<p> LASTING LEGACIES
+<p> PHONE
+<p> (604) 688-5311
+<p> VISIT US
+<p> #1510 - 475 Howe Street
+<p> Vancouver, BC, V6C 2B3
+[a href=https://maps.app.goo.gl/TUkwVqiytuH7VZdHA]
+<p> SEE ON MAP
+<h3> CONTACT US
+<p> We're excited to connect with you! Fill out the form below, and let's embark on the journey of turning your vision into a reality.
+<h4> NAVIGATE
+[a href=./]
+<a> Home
+[a href=./about]
+<a> About
+[a href=./projects]
+<a> Projects
+[a href=./publications]
+<a> Publications
+[a href=./contact-us]
+<a> Contact
+<h4> Projects
+[a href=./projects]
+<a> All
+[a href=./projects/hospitality]
+<a> Hospitality
+[a href=./projects/residential]
+<a> Residential
+[a href=./projects/Industrial]
+<a> Industrial
+[a href=./projects/commercial]
+<a> Commercial
+[a href=./projects/Master-Plans]
+<a> Master Plans
+<h4> SOCIAL MEDIA
+[a href=https://www.facebook.com/swissrealgroup/]
+<p> Facebook
+[a href=https://ca.linkedin.com/company/swissreal-group]
+<p> Linkedin
+[a href=https://www.instagram.com/swissrealgroup/]
+<p> Instagram
+[img alt="" src=https://framerusercontent.com/images/9fkY4aD8cQ7RHUwy2LDm21AUj7k.svg]
+<p> BUILDING TOMORROW
+<p> SUSTAINABLE SPACES
+<p> LASTING LEGACIES
+<p> PHONE
+<p> (604) 688-5311
+<p> VISIT US
+<p> #1510 - 475 Howe Street
+<p> Vancouver, BC, V6C 2B3
+[a href=https://maps.app.goo.gl/TUkwVqiytuH7VZdHA]
+<p> SEE ON MAP
+<h3> CONTACT US
+<p> We're excited to connect with you! Fill out the form below, and let's embark on the journey of turning your vision into a reality.
+<h4> NAVIGATE
+[a href=./]
+<a> Home
+[a href=./about]
+<a> About
+[a href=./projects]
+<a> Projects
+[a href=./publications]
+<a> Publications
+[a href=./contact-us]
+<a> Contact
+<h4> Projects
+[a href=./projects]
+<a> All
+[a href=./projects/hospitality]
+<a> Hospitality
+[a href=./projects/residential]
+<a> Residential
+[a href=./projects/Industrial]
+<a> Industrial
+[a href=./projects/commercial]
+<a> Commercial
+[a href=./projects/Master-Plans]
+<a> Master Plans
+<h4> SOCIAL MEDIA
+[a href=https://www.facebook.com/swissrealgroup/]
+<p> Facebook
+[a href=https://ca.linkedin.com/company/swissreal-group]
+<p> Linkedin
+[a href=https://www.instagram.com/swissrealgroup/]
+<p> Instagram
+[img alt="" src=https://framerusercontent.com/images/9fkY4aD8cQ7RHUwy2LDm21AUj7k.svg]
+<p> BUILDING TOMORROW
+<p> SUSTAINABLE SPACES
+<p> LASTING LEGACIES
+<p> PHONE
+<p> (604) 688-5311
+<p> VISIT US
+<p> #1510 - 475 Howe Street
+<p> Vancouver, BC, V6C 2B3
+[a href=https://maps.app.goo.gl/TUkwVqiytuH7VZdHA]
+<p> SEE ON MAP
+<h3> CONTACT US
+<p> We're excited to connect with you! Fill out the form below, and let's embark on the journey of turning your vision into a reality.
+<h4> NAVIGATE
+[a href=./]
+<a> Home
+[a href=./about]
+<a> About
+[a href=./projects]
+<a> Projects
+[a href=./publications]
+<a> Publications
+[a href=./contact-us]
+<a> Contact
+<h4> Projects
+[a href=./projects]
+<a> All
+[a href=./projects/hospitality]
+<a> Hospitality
+[a href=./projects/residential]
+<a> Residential
+[a href=./projects/Industrial]
+<a> Industrial
+[a href=./projects/commercial]
+<a> Commercial
+[a href=./projects/Master-Plans]
+<a> Master Plans
+<h4> SOCIAL MEDIA
+[a href=https://www.facebook.com/swissrealgroup/]
+<p> Facebook
+[a href=https://ca.linkedin.com/company/swissreal-group]
+<p> Linkedin
+[a href=https://www.instagram.com/swissrealgroup/]
+<p> Instagram
+[img alt="" src=https://framerusercontent.com/images/9fkY4aD8cQ7RHUwy2LDm21AUj7k.svg]
+<p> BUILDING TOMORROW
+<p> SUSTAINABLE SPACES
+<p> LASTING LEGACIES
+<p> PHONE
+<p> (604) 688-5311
+<p> VISIT US
+<p> #1510 - 475 Howe Street
+<p> Vancouver, BC, V6C 2B3
+[a href=https://maps.app.goo.gl/TUkwVqiytuH7VZdHA]
+<p> SEE ON MAP
+<h3> CONTACT US
+<p> We're excited to connect with you! Fill out the form below, and let's embark on the journey of turning your vision into a reality.
+<h4> NAVIGATE
+[a href=./]
+<a> Home
+[a href=./about]
+<a> About
+[a href=./projects]
+<a> Projects
+[a href=./publications]
+<a> Publications
+[a href=./contact-us]
+<a> Contact
+<h4> Projects
+[a href=./projects]
+<a> All
+[a href=./projects/hospitality]
+<a> Hospitality
+[a href=./projects/residential]
+<a> Residential
+<p> Industrial
+[a href=./projects/commercial]
+<a> Commercial
+[a href=./projects/Master-Plans]
+<a> Master Plans
+<h4> SOCIAL MEDIA
+[a href=https://www.facebook.com/swissrealgroup/]
+<p> Facebook
+[a href=https://ca.linkedin.com/company/swissreal-group]
+<p> Linkedin
+[a href=https://www.instagram.com/swissrealgroup/]
+<p> Instagram

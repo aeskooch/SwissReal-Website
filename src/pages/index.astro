@@ -1,0 +1,235 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Logo from '../components/Logo.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import Divider from '../components/Divider.astro';
+import Stats from '../components/Stats.astro';
+import ProjectTile from '../components/ProjectTile.astro';
+import { images, whySwissReal, partnerLogos, partnerStrip } from '../data/site';
+import { imageUrl } from '../lib/images';
+import { getProjects, projectBySlug } from '../lib/content';
+import team from '../data/team.json';
+
+const projects = await getProjects();
+const pick = (s: string) => projectBySlug(projects, s)!;
+const residential = [pick('pierwell-in-dundarave'), pick('maple-ridge-master-planning-7-phases')];
+const commercial = [pick('the-exchange-building'), pick('fedex-distribution-center')];
+const founder = team[0];
+const wordmarkBg = imageUrl(images.homeWordmark);
+const strip = [...partnerStrip, ...partnerStrip];
+---
+<Base>
+  <!-- Hero: animated image-filled wordmark -->
+  <section class="hero">
+    <div class="hero__brand">
+      <p class="hero__word" aria-hidden="true" style={`--word-bg:url(${wordmarkBg})`}>SWISSREAl</p>
+      <h1 class="hero__sub"><span class="sr-only">SwissReal </span>GROUP OF COMPANIES</h1>
+    </div>
+    <div class="hero__actions">
+      <Button href="/#why-swissreal" plain>LEARN MORE</Button>
+      <Logo class="hero__mark" />
+    </div>
+  </section>
+
+  <!-- Featured project -->
+  <header class="feature">
+    <div class="feature__bg" data-parallax="0.15"><Img src={images.homeFeature} sizes="100vw" alt="" /></div>
+    <div class="feature__overlay"></div>
+    <div class="feature__content" data-reveal>
+      <p class="feature__kicker">Presenting Our Pinnacle Project</p>
+      <h2 class="t-h2 feature__title">EXCHANGE</h2>
+      <p class="t-label feature__text">Explore the Culmination of Innovation and Excellence</p>
+      <Button href="/projects/the-exchange-building" variant="light">VIEW PROJECT</Button>
+    </div>
+  </header>
+
+  <!-- Stats, values, why -->
+  <section class="section stats-values container">
+    <Stats />
+    <div class="values" data-reveal>
+      <Logo class="values__mark" />
+      <p class="t-quote values__quote">Pioneering Sustainable Growth and Lasting Value Through Environmental, Social, and Governance Principles.</p>
+    </div>
+    <div class="why" id="why-swissreal">
+      <div class="why__image" data-reveal><Img src={images.homeWhy} sizes="272px" alt="" /></div>
+      <div class="why__content">
+        <h2 class="t-h2" data-reveal>Why SWISSREAL?</h2>
+        <ul class="why__list" data-accordion>
+          {whySwissReal.map((item, i) => (
+            <li class="acc" data-acc-item data-reveal style={`--d:${i * 0.05}s`}>
+              <button class="acc__trigger" type="button" aria-expanded="false" aria-controls={`why-${i}`} data-acc-trigger>
+                <span class="t-h3">{item.title}</span><Icon name="plus" class="acc__icon" />
+              </button>
+              <div class="acc__panel" id={`why-${i}`}><div><p class="t-small">{item.text}</p></div></div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section home-projects container">
+    <div class="home-projects__group">
+      <SectionHeading badge="Projects" title="Residential" sub="Building Beyond Walls" />
+      <Divider class="hp-divider" />
+      <div class="hp-cta"><Button href="/projects/residential">VIEW ALL RESIDENTIALS</Button></div>
+      <div class="hp-grid">{residential.map((p, i) => <ProjectTile project={p} delay={i * 0.1} />)}</div>
+    </div>
+    <div class="home-projects__group">
+      <SectionHeading badge="Projects" title="Commercial" sub="Building Beyond Walls" />
+      <Divider class="hp-divider" />
+      <div class="hp-cta"><Button href="/projects/commercial">VIEW ALL COMMERCIALS</Button></div>
+      <div class="hp-grid">{commercial.map((p, i) => <ProjectTile project={p} delay={i * 0.1} />)}</div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="brands">
+    <div class="container">
+      <div class="brands__head">
+        <SectionHeading badge="" badgeIcon="collab" title="A Legacy of Partnerships" color="var(--light)" titleClass="brands__title" />
+        <p class="t-body brands__text" data-reveal>We're honoured to have partnered with these reputable organizations on impactful projects through the decades.</p>
+      </div>
+      <Divider variant="light" />
+      <ul class="brands__logos" data-reveal>
+        {partnerLogos.map((b) => <li><img src={b.image} alt={b.name} loading="lazy" /></li>)}
+      </ul>
+    </div>
+    <div class="marquee brands__strip" style="--marquee-dur:45s">
+      {[0, 1].map((k) => (
+        <ul class="marquee__track" aria-hidden={k === 1 ? 'true' : undefined}>
+          {strip.map((b) => (
+            <li class="brand-card"><img src={b.image} alt="" loading="lazy" /><p>{b.name}</p></li>
+          ))}
+        </ul>
+      ))}
+    </div>
+  </section>
+
+  <!-- Team teaser -->
+  <section class="team-teaser">
+    <div class="container team-teaser__inner">
+      <div class="team-teaser__head">
+        <SectionHeading badge="OUR TEAM" badgeIcon="team" title="Welcome to the SwissReal Team" sub="where expertise and vision converge to shape the future of real estate." color="var(--cream)" badgeColor="var(--cream)" />
+        <p class="t-body team-teaser__text" data-reveal>Our team's forward-thinking approach ensures that we meet and exceed the expectations of those who entrust us with their investment goals.</p>
+        <div data-reveal><Button href="/about#team" variant="light">VIEW ALL MEMBERS</Button></div>
+      </div>
+      <div class="member member--home" data-reveal>
+        <div class="member__photo">
+          <Img src={images.homeFounder} sizes="350px" alt={founder.name} />
+          <button class="member__eye" type="button" data-bio-open="bio-home-founder" aria-label={`Read biography of ${founder.name}`}><Icon name="eye" /></button>
+        </div>
+        <h3 class="t-h3">{founder.name}</h3>
+        <p class="t-label member__role">EXECUTIVE DIRECTOR & FOUNDER</p>
+      </div>
+    </div>
+    <dialog class="bio" id="bio-home-founder" aria-label={founder.name}>
+      <button class="bio__close" type="button" data-bio-close aria-label="Close"><Icon name="x" /></button>
+      <h3 class="t-h3">{founder.name}</h3>
+      <p class="t-label">{founder.role}</p>
+      <div class="bio__text">{founder.bio.map((t) => <p>{t}</p>)}</div>
+    </dialog>
+  </section>
+</Base>
+
+<style>
+  .section { padding-top: 100px; padding-bottom: 100px; }
+
+  /* Hero */
+  .hero { background: var(--cream); padding-top: calc(var(--header-h) + 254px); overflow: hidden; }
+  .hero__brand { text-align: center; }
+  .hero__word {
+    font-family: 'Nunito Sans', var(--font); font-weight: 900; text-transform: uppercase; white-space: nowrap;
+    font-size: 24.455vw; line-height: 0.8; letter-spacing: -0.12em; margin-left: -0.06em; padding-top: 0.02em;
+    color: transparent; background-image: var(--word-bg); background-size: auto 120%; background-repeat: repeat-x; background-position: 0 50%;
+    -webkit-background-clip: text; background-clip: text; animation: word-pan 60s linear infinite;
+  }
+  @keyframes word-pan { to { background-position: -1911px 50%; } }
+  .hero__sub {
+    margin-top: -0.2vw; font-size: 52px; font-weight: 300; line-height: 1; letter-spacing: 3px; color: var(--ink);
+    animation: hero-sub 1.6s var(--ease) both .2s;
+  }
+  @keyframes hero-sub { from { opacity: 0; letter-spacing: 18px; filter: blur(6px); } to { opacity: 1; letter-spacing: 3px; filter: none; } }
+  .hero__actions { display: flex; flex-direction: column; align-items: center; gap: 30px; padding: 12px var(--pad-x) 212px; }
+  .hero__actions :global(.btn) { width: 164px; }
+  .hero :global(.hero__mark) { width: 39px; height: 40px; color: var(--red); }
+
+  /* Feature */
+  .feature { position: relative; height: 600px; overflow: hidden; display: grid; place-items: center; text-align: center; color: var(--cream); padding: 60px; }
+  .feature__bg { position: absolute; inset: -60px 0; transform: translateY(var(--py, 0)); }
+  .feature__bg :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .feature__overlay { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.5); }
+  .feature__content { position: relative; display: flex; flex-direction: column; align-items: center; }
+  .feature__kicker { font-size: 25px; font-weight: 700; line-height: 1.4; letter-spacing: -0.01em; text-transform: uppercase; color: var(--snow); }
+  .feature__title { margin-top: 20px; letter-spacing: 0; }
+  .feature__text { margin-top: 20px; }
+  .feature__content :global(.btn) { margin-top: 20px; width: 178px; }
+
+  /* Stats + values + why */
+  .stats-values { padding-bottom: 70px; }
+  .values { display: flex; flex-direction: column; align-items: center; gap: 39px; padding: 100px 0; text-align: center; }
+  .values :global(.values__mark) { width: 39px; height: 40px; color: var(--red); }
+  .values__quote { max-width: 867px; }
+  .why { display: grid; grid-template-columns: 272px 1fr; gap: 50px; }
+  .why__image { opacity: .79; }
+  .why__image :global(img) { width: 272px; height: 264px; object-fit: cover; filter: grayscale(1); }
+  .why__content h2 { margin-bottom: 50px; }
+  .why__list .acc + .acc { margin-top: 16px; }
+
+  /* Projects */
+  .home-projects { padding-top: 0; display: flex; flex-direction: column; gap: 39px; }
+  .home-projects :global(.hp-divider) { margin-top: 30px; }
+  .hp-cta { display: flex; justify-content: flex-end; margin-top: 30px; }
+  .hp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px; }
+
+  /* Brands */
+  .brands { background: var(--dark); color: var(--light); padding: 50px 0 0; overflow: hidden; }
+  .brands__head { display: flex; flex-direction: column; gap: 20px; padding-bottom: 30px; }
+  .brands :global(.brands__title) { max-width: 600px; }
+  .brands :global(.badge) { color: var(--orange); }
+  .brands__text { max-width: 400px; }
+  .brands__logos { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 120px; filter: grayscale(1); }
+  .brands__logos li { height: 88px; display: grid; place-items: center; padding: 0 40px; border-bottom: 1px solid var(--line-light); }
+  .brands__logos li:not(:nth-child(3n)) { border-right: 1px solid var(--line-light); }
+  .brands__logos img { max-height: 44px; max-width: 200px; object-fit: contain; opacity: .85; transition: opacity .3s; }
+  .brands__logos li:hover img { opacity: 1; }
+  .brands__strip { margin-top: 130px; padding-bottom: 60px; }
+  .brands__strip .marquee__track { gap: 40px; padding-right: 40px; }
+  .brand-card { width: 325px; flex: none; display: flex; flex-direction: column; align-items: center; gap: 27px; padding-bottom: 30px; border-bottom: 1px solid var(--line-light); filter: grayscale(1); text-align: center; }
+  .brand-card img { height: 54px; width: auto; max-width: 180px; object-fit: contain; }
+  .brand-card p { font-size: 20px; line-height: 1.4; letter-spacing: -0.2px; text-transform: uppercase; }
+
+  /* Team teaser */
+  .member--home { align-items: center; padding-bottom: 30px; }
+  .member--home > * { width: 350px; max-width: 100%; }
+  .team-teaser { background: var(--orange); color: var(--cream); }
+  .team-teaser__inner { display: grid; grid-template-columns: minmax(0, 602px) minmax(0, 602px); justify-content: space-between; padding-top: 100px; }
+  .team-teaser__head { display: flex; flex-direction: column; gap: 20px; padding: 13px 0 60px; }
+  .team-teaser__head :global(.sh__sub) { line-height: 1; }
+  .team-teaser__text { max-width: 400px; }
+  .team-teaser__head :global(.btn) { width: 211px; }
+  @media (max-width: 999px) {
+    .hero__sub { font-size: 40px; }
+    .why { grid-template-columns: 1fr; }
+    .why__image :global(img) { width: 100%; height: 320px; }
+    .team-teaser__inner { grid-template-columns: 1fr; gap: 40px; }
+    .member--home { align-items: flex-start; }
+  }
+  @media (max-width: 809px) {
+    .hero { padding-top: calc(var(--header-h) + 24px); }
+    .hero__sub { font-size: 32px; letter-spacing: 0; margin-top: 18px; animation: none; }
+    .hero__actions { padding-top: 30px; padding-bottom: 80px; }
+    .feature { height: 600px; padding: 20px; }
+    .feature__kicker { font-size: 25px; max-width: 260px; text-align: left; }
+    .values { padding: 80px 0; }
+    .hp-grid { grid-template-columns: 1fr; }
+    .brands__logos { grid-template-columns: 1fr 1fr; margin-top: 60px; }
+    .brands__logos li { padding: 0 16px; border-right: 1px solid var(--line-light); }
+    .brands__logos li:nth-child(2n) { border-right: 0; }
+    .brands__strip { margin-top: 60px; }
+  }
+</style>

@@ -1,0 +1,33 @@
+---
+import Icon from './Icon.astro';
+import SectionHeading from './SectionHeading.astro';
+import Divider from './Divider.astro';
+import { stats } from '../data/site';
+---
+<div class="stats-block">
+  <SectionHeading badge="ACHIEVEMENTS & MILESTONES" badgeIcon="buildings" title="Landmarks of Success" sub="Our Milestone Achievements" />
+  <Divider class="stats-block__divider" />
+  <ul class="stats">
+    {stats.map((s, i) => (
+      <li class="stat" data-reveal style={`--d:${i * 0.1}s`}>
+        <Icon name={s.icon} class="stat__icon" />
+        <p class="t-h2 stat__value">{s.value}</p>
+        <p class="t-label stat__label">{s.label}</p>
+      </li>
+    ))}
+  </ul>
+</div>
+<style>
+  .stats-block :global(.stats-block__divider) { margin-top: 20px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding-top: 50px; }
+  .stat { position: relative; padding: 15px; min-height: 106px; }
+  .stat :global(.stat__icon) { position: absolute; left: 0; top: 8px; width: 80px; height: 80px; color: rgba(47, 45, 48, 0.12); }
+  .stat__value { position: relative; }
+  .stat__label { position: relative; margin: 10px 0 0 52px; }
+  @media (max-width: 999px) { .stats { grid-template-columns: repeat(2, 1fr); row-gap: 30px; } }
+  @media (max-width: 809px) {
+    .stats { grid-template-columns: 1fr; row-gap: 26px; }
+    .stat__label { margin: -24px 0 0 110px; }
+    .stat__value { font-size: 24px; }
+  }
+</style>

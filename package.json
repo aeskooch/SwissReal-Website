@@ -1,0 +1,23 @@
+{
+  "name": "swissreal-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SwissReal Group of Companies website (Astro static build + small Express server). No Framer dependency.",
+  "engines": { "node": ">=20.3.0" },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "start": "node server.mjs",
+    "preview": "npm run build && npm start",
+    "optimize-images": "node scripts/optimize-images.mjs"
+  },
+  "dependencies": {
+    "astro": "5.18.2",
+    "express": "^5.1.0",
+    "nodemailer": "^7.0.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}

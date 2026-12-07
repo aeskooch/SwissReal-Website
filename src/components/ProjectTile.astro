@@ -1,0 +1,15 @@
+---
+import Img from './Img.astro';
+import type { Project } from '../lib/content';
+interface Props { project: Project; delay?: number }
+const { project, delay = 0 } = Astro.props;
+const p = project.data;
+---
+<a class="ptile" href={`/projects/${p.slug}`} data-reveal style={`--d:${delay}s`}>
+  <h3 class="t-h3 ptile__title">{p.title}</h3>
+  <div class="ptile__media"><Img src={p.cardImage} alt={p.title} sizes="(max-width: 999px) 100vw, 50vw" /></div>
+  <div class="meta">
+    <div><p class="t-label meta__k">Year</p><p class="meta__v">{p.year}</p></div>
+    <div><p class="t-label meta__k">Location</p><p class="meta__v">{p.location}</p></div>
+  </div>
+</a>
